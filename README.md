@@ -1,2 +1,20 @@
-# CodeAlpha_BasicChatbot
-A simple Python-based chatbot developed as part of the CodeAlpha Python Programming Internship. It interacts with users through predefined responses using if-elif statements, loops, functions, and user input.
+
+# Basic Chatbot
+
+This is a simple chatbot developed using Python.
+
+## Features
+- Greets users
+- Answers simple questions
+- Uses predefined responses
+- Exits when the user types bye
+
+## Technologies
+- Python
+- If-elif statements
+- While loop
+- Functions
+- User input
+
+## Internship
+CodeAlpha Python Programming Internship
